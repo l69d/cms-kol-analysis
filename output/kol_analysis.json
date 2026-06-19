@@ -1,0 +1,288 @@
+{
+  "dataset": "CMS Open Payments 2023 \u2014 General Payments",
+  "total_spend": 93223917.04,
+  "unique_physicians": 190298,
+  "companies": 22,
+  "oncology_kols": 5496,
+  "independent_oncology_kols": 449,
+  "company_ranking": [
+    {
+      "company": "Janssen (J&J)",
+      "spend": 48568627.27,
+      "physicians": 112885
+    },
+    {
+      "company": "Horizon (Amgen)",
+      "spend": 17064049.72,
+      "physicians": 22483
+    },
+    {
+      "company": "Dermavant (Organon)",
+      "spend": 6537745.85,
+      "physicians": 10151
+    },
+    {
+      "company": "Actelion (J&J)",
+      "spend": 4995532.89,
+      "physicians": 10246
+    },
+    {
+      "company": "Corium (Gurnet Point)",
+      "spend": 3256279.07,
+      "physicians": 26793
+    },
+    {
+      "company": "Alcon (Novartis-spin)",
+      "spend": 2387936.77,
+      "physicians": 992
+    },
+    {
+      "company": "Collegium Pharmaceutical",
+      "spend": 2058100.12,
+      "physicians": 6824
+    },
+    {
+      "company": "Insmed",
+      "spend": 1896478.04,
+      "physicians": 4694
+    },
+    {
+      "company": "Progenics (Lantheus)",
+      "spend": 1711081.84,
+      "physicians": 3819
+    },
+    {
+      "company": "Novartis",
+      "spend": 1545031.49,
+      "physicians": 17945
+    },
+    {
+      "company": "Lantheus Medical Imaging",
+      "spend": 876413.36,
+      "physicians": 1591
+    },
+    {
+      "company": "Impel Pharmaceuticals",
+      "spend": 839490.35,
+      "physicians": 4572
+    },
+    {
+      "company": "Dynavax",
+      "spend": 402681.9,
+      "physicians": 3160
+    },
+    {
+      "company": "Verrica Pharmaceuticals",
+      "spend": 351322.54,
+      "physicians": 2789
+    },
+    {
+      "company": "Neos Therapeutics",
+      "spend": 273456.38,
+      "physicians": 3469
+    }
+  ],
+  "top_oncology_kols": [
+    {
+      "name": "APRIL TEITELBAUM",
+      "total": 175312.5,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "SAN DIEGO",
+      "state": "CA",
+      "top_company": "Progenics (Lantheus)"
+    },
+    {
+      "name": "EDWARD OBEDIAN",
+      "total": 142226.13,
+      "specialty": "Allopathic & Osteopathic Physicians|Radiology|Radiation Oncology",
+      "city": "OYSTER BAY",
+      "state": "NY",
+      "top_company": "Progenics (Lantheus)"
+    },
+    {
+      "name": "MAHDI TAHA",
+      "total": 115176.35,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "DELRAY BEACH",
+      "state": "FL",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "DAVID WATERHOUSE",
+      "total": 83927.38,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "CINCINNATI",
+      "state": "OH",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "RUEMU BIRHIRAY",
+      "total": 79432.7,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "INDIANAPOLIS",
+      "state": "IN",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "VIJAY GUNUGANTI",
+      "total": 76289.7,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "SAN ANTONIO",
+      "state": "TX",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "RAYMOND THERTULIEN",
+      "total": 76209.78,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "CHARLOTTE",
+      "state": "NC",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "RAFAT ABONOUR",
+      "total": 74918.52,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology",
+      "city": "INDIANAPOLIS",
+      "state": "IN",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "DAVID VESOLE",
+      "total": 71091.49,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "HACKENSACK",
+      "state": "NJ",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "HENRY FUNG",
+      "total": 69217.76,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "PHILADELPHIA",
+      "state": "PA",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "THOMAS BOIKE",
+      "total": 61348.71,
+      "specialty": "Allopathic & Osteopathic Physicians|Radiology|Radiation Oncology",
+      "city": "CLARKSTON",
+      "state": "MI",
+      "top_company": "Progenics (Lantheus)"
+    },
+    {
+      "name": "ASAD DEAN",
+      "total": 61183.27,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "FORT WORTH",
+      "state": "TX",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "AMIT MEHTA",
+      "total": 51294.88,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "CARY",
+      "state": "NC",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "HANA SAFAH",
+      "total": 48359.35,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "NEW ORLEANS",
+      "state": "LA",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "DANNY LANDAU",
+      "total": 47902.21,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "ORLANDO",
+      "state": "FL",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "CESAR RODRIGUEZ VALDES",
+      "total": 47111.47,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "NEW YORK",
+      "state": "NY",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "HAMZA HASHMI",
+      "total": 42229.52,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology",
+      "city": "CHARLESTON",
+      "state": "SC",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "LEONID SHUNYAKOV",
+      "total": 41257.44,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "BOLIVAR",
+      "state": "MO",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "JARROD HOLMES",
+      "total": 39606.88,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "SANTA ROSA",
+      "state": "CA",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "ARON KEFELA",
+      "total": 39128.16,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "HIRAM",
+      "state": "GA",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "SCOTT GOLDSMITH",
+      "total": 38093.0,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology",
+      "city": "DUARTE",
+      "state": "CA",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "MOHIT NARANG",
+      "total": 37856.82,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Medical Oncology",
+      "city": "OWING MILLS",
+      "state": "MD",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "ESHAN PATEL",
+      "total": 37206.85,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "BROOKLYN",
+      "state": "NY",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "NANCY DAWSON",
+      "total": 36958.9,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "BALTIMORE",
+      "state": "MD",
+      "top_company": "Janssen (J&J)"
+    },
+    {
+      "name": "KELLY MCCAUL",
+      "total": 35711.21,
+      "specialty": "Allopathic & Osteopathic Physicians|Internal Medicine|Hematology & Oncology",
+      "city": "SIOUX FALLS",
+      "state": "SD",
+      "top_company": "Janssen (J&J)"
+    }
+  ],
+  "generated": "2026-06-19T20:45:00.341762"
+}

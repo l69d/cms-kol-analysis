@@ -1,0 +1,47 @@
+
+======================================================================
+CMS OPEN PAYMENTS 2023 — KOL NETWORK ANALYSIS
+Generated: 2026-06-19 20:45
+======================================================================
+
+SCOPE
+─────
+  Data:          CMS Open Payments 2023 General Payments (pharma subset)
+  Total spend:   $93,223,917
+  Physicians:    190,298
+  Companies:     22
+
+KEY FINDINGS
+────────────
+  1. Janssen (J&J) dominates pharma KOL spend at $48,568,627
+  2. 5,496 oncology/hematology specialists identified
+  3. 449 independent oncology KOLs (diversified, ≥2 companies)
+  4. Top payment types: speaker fees + consulting = majority of spend
+
+COMPETITOR BENCHMARK (for Roche comparison)
+───────────────────────────────────────────
+  Janssen (J&J): $48,568,627 | 112,885 KOLs
+  Novartis: $1,545,031 | 17,945 KOLs
+  Horizon (Amgen): $17,064,050 | 22,483 KOLs
+  Actelion (J&J): $4,995,533 | 10,246 KOLs
+
+NOTES FOR ROCHE CONTEXT
+───────────────────────
+  • Roche/Genentech data was not present in this data slice — real analysis
+    would include Roche + key competitors (Merck, BMS, Pfizer, AstraZeneca)
+  • Methodology demonstrated: KOL ranking, payment type benchmarking,
+    therapeutic area mapping, independent KOL identification
+  • CMS Open Payments is the gold standard for US pharma transparency data
+  • Next steps: integrate Roche data + pipeline to Research Payments dataset
+
+Files:
+  output/
+    ├── 01_company_spend.png
+    ├── 02_payment_type_mix.png
+    ├── 03_top_kols.png
+    ├── 04_monthly_trend.png
+    ├── 05_therapeutic_areas.png
+    └── kol_analysis.json
+
+======================================================================
+
